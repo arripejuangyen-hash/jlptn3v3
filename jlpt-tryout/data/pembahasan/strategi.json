@@ -1,0 +1,84 @@
+{
+  "kanji_reading": {
+    "title": "問題1: Kanji Reading — Strategi Mengerjakan",
+    "tips": [
+      "Jangan baca seluruh kalimat dulu. Fokus langsung ke kata yang digarisbawahi — kalimat di sekitarnya hanya konteks, bukan kunci jawaban.",
+      "Banyak distractor sengaja mengganti satu suku kata kecil (misal ふくつう vs ずつう). Baca tiap pilihan PELAN, jangan terburu menyamakan dengan bunyi yang familiar.",
+      "Kanji yang sama bisa punya bacaan berbeda tergantung posisi: 西 dibaca にし sendirian, tapi せい dalam kata gabungan seperti 西洋. Hafalkan pola on-yomi (bacaan China, dipakai di kata gabungan formal) vs kun-yomi (bacaan asli Jepang, dipakai saat berdiri sendiri).",
+      "Target waktu: maksimal 30 detik per soal. Ini bagian yang harus cepat — kalau ragu lebih dari itu, tandai dan lanjut, baru kembali nanti."
+    ]
+  },
+  "orthography": {
+    "title": "問題2: Orthography (Menulis Kanji) — Strategi Mengerjakan",
+    "tips": [
+      "Perhatikan radikal (bagian kanji) yang mirip tapi beda arti — misalnya 性 (sifat) vs 姓 (nama keluarga) sangat mirip bentuknya tapi beda makna total.",
+      "Kalau ragu antara dua kanji yang mirip, coba pikirkan arti masing-masing radikal. 歩道 (歩=jalan kaki) jelas lebih masuk akal untuk \"trotoar\" dibanding 走道 (走=lari).",
+      "Distractor sering berupa kanji nyata tapi tidak dipakai untuk kata itu (misal 押つ, 折つ — kanjinya ada tapi bentuk kata kerjanya tidak baku). Kalau bentuknya terasa aneh diucapkan, kemungkinan itu jebakan."
+    ]
+  },
+  "vocabulary": {
+    "title": "問題3, 4, 5: Kosakata (Konteks, Parafrase, Penggunaan) — Strategi Mengerjakan",
+    "tips": [
+      "問題3 (mengisi kosakata sesuai konteks): baca SELURUH kalimat dulu, termasuk bagian setelah kata yang dikosongkan — sering ada petunjuk di akhir kalimat (misal alasan dengan ので/から) yang menentukan kata mana yang cocok.",
+      "問題4 (parafrase/cari makna terdekat): jangan cari kata yang BUNYINYA mirip, cari kata yang MAKNANYA sama. キッチン dan オフィス adalah kata serapan asing — pikirkan dulu artinya dalam bahasa Jepang asli (台所, 事務所) sebelum mencocokkan pilihan.",
+      "問題5 (penggunaan kata yang benar): ini jenis soal paling memakan waktu karena harus baca 4 kalimat penuh. Strategi efisien: pahami dulu arti kata yang diujikan, lalu untuk tiap pilihan tanya 'apakah kata ini SECARA ALAMI dipakai di kalimat ini, atau orang Jepang akan pakai kata lain?' — banyak distractor punya kalimat yang masuk akal secara logika tapi kata yang dipakai tidak alami/tidak lazim.",
+      "Kosakata abstrak seperti 目的 (tujuan) sering disandingkan dengan kata yang mirip makna tapi beda nuansa (目標=target, 理由=alasan, 希望=harapan) — hafalkan kelompok kata sinonim seperti ini sekaligus, bukan satu-satu."
+    ]
+  },
+  "grammar_select": {
+    "title": "問題6: Grammar — Memilih Bentuk Tata Bahasa — Strategi Mengerjakan",
+    "tips": [
+      "Identifikasi dulu APA yang diuji: partikel (も/は/に), bentuk kondisional (たら/ば/と), atau ekspresi majemuk (てしまう/てくれる). Tiap kategori punya cara berpikir berbeda.",
+      "Untuk soal dengan banyak pilihan yang 'mirip secara struktur' (misal 〜たら vs 〜たら vs 〜たら dengan kata kerja beda bentuk), coba terjemahkan tiap pilihan secara harfiah ke bahasa Indonesia — ini sering membantu memilah mana yang logis di konteks waktu/sebab-akibat kalimat itu.",
+      "Untuk percakapan dengan honorifik (です/ます, ～ていただく, ～てもらう), perhatikan SIAPA berbicara ke SIAPA — atasan ke bawahan beda pola dengan bawahan ke atasan, dan permintaan tolong punya banyak level kesopanan."
+    ]
+  },
+  "grammar_compose": {
+    "title": "問題7: Grammar — Menyusun Kalimat (★) — Strategi Mengerjakan",
+    "tips": [
+      "JANGAN coba menyusun seluruh 4 pilihan sekaligus dari awal. Cari dulu pasangan kata yang PASTI nyambung (misal partikel yang pasti mengikuti kata benda tertentu), baru bangun dari situ.",
+      "Ingat: kamu hanya perlu tahu kata MANA yang ada di posisi★, tidak perlu yakin 100% urutan semuanya. Kalau sudah yakin 2 dari 4 posisi, kadang itu cukup untuk menentukan jawaban.",
+      "Baca kalimat sebelum dan sesudah blank dengan teliti — sering ada partikel di awal/akhir kalimat yang memberi petunjuk kuat kata apa yang seharusnya ada di ujung susunan."
+    ]
+  },
+  "grammar_text": {
+    "title": "問題8: Text Grammar (Mengisi Paragraf) — Strategi Mengerjakan",
+    "tips": [
+      "Ini SATU-SATUNYA bagian yang wajib dibaca utuh dari awal sampai akhir SEBELUM menjawab — jangan langsung lompat ke nomor soal seperti mondai lain.",
+      "Soal-soal di sini saling terkait dalam satu alur cerita/esai. Kata sambung (でも/つまり/ところで) di satu nomor sering ditentukan oleh kalimat SEBELUM dan SESUDAHnya, bukan hanya kalimat itu sendiri.",
+      "Untuk kata penutup/penegasan di akhir esai (seperti pola 〜なのです), pikirkan nada keseluruhan tulisan: apakah penulis sedang menyimpulkan dengan yakin, bertanya-tanya, atau menjelaskan alasan? Nada itu menentukan pilihan yang tepat."
+    ]
+  },
+  "reading_short": {
+    "title": "問題9: Reading — Bacaan Pendek — Strategi Mengerjakan",
+    "tips": [
+      "Bacaan pendek (1 paragraf) biasanya hanya punya SATU pertanyaan kunci — fokus cari apa yang sebenarnya ditanyakan (sering berupa 'apa yang dimaksud dengan kata/frasa yang digarisbawahi ini').",
+      "Untuk soal berbentuk pengumuman/email resmi: baca bagian PALING BAWAH dulu (info kontak, syarat, catatan tambahan) — sering jawaban kunci ada di detail kecil yang gampang terlewat kalau baca cepat dari atas.",
+      "Kata 'ini/itu' yang digarisbawahi (こ/そ/あ) hampir selalu merujuk ke kalimat SEBELUMNYA — baca ulang kalimat sebelum kata itu untuk menemukan apa yang sebenarnya dirujuk."
+    ]
+  },
+  "reading_mid": {
+    "title": "問題10: Reading — Bacaan Sedang — Strategi Mengerjakan",
+    "tips": [
+      "Ada 3 soal per bacaan, biasanya mengikuti URUTAN paragraf: soal pertama tentang awal bacaan, soal terakhir tentang kesimpulan/paragraf akhir. Manfaatkan pola ini untuk navigasi cepat.",
+      "Soal terakhir biasanya bertanya 'tema keseluruhan' — jawab ini PALING TERAKHIR setelah paham detail dari 2 soal sebelumnya, karena jawabannya butuh pemahaman bacaan secara utuh, bukan satu bagian saja.",
+      "Hindari memilih jawaban yang HANYA benar sebagian — distractor sering mengambil 1 fakta benar dari bacaan tapi menggabungkannya dengan kesimpulan yang salah/berlebihan."
+    ]
+  },
+  "reading_long": {
+    "title": "問題11: Reading — Bacaan Panjang (Narasi) — Strategi Mengerjakan",
+    "tips": [
+      "Bacaan ini biasanya narasi personal (pengalaman pribadi penulis) dengan alur waktu: motivasi awal → proses/kesulitan → hasil → refleksi. Petakan 4 fase ini saat membaca supaya tahu di paragraf mana jawaban tiap soal kemungkinan berada.",
+      "Soal yang menanyakan 'mengapa merasa lega/senang setelah melakukan X' biasanya jawabannya ada di kalimat PERSIS SEBELUM atau SESUDAH bagian yang digarisbawahi, bukan di paragraf lain.",
+      "Soal terakhir sering menanyakan PERASAAN tersembunyi tokoh lain (bukan tokoh utama/penulis) — perhatikan dialog langsung tokoh itu, karena jawabannya biasanya disimpulkan dari KATA-KATA yang diucapkan, bukan dari narasi penulis."
+    ]
+  },
+  "reading_info": {
+    "title": "問題12: Information Retrieval (Tabel/Brosur) — Strategi Mengerjakan",
+    "tips": [
+      "JANGAN baca seluruh tabel dari atas ke bawah. Baca soal dulu, catat SEMUA syarat yang disebutkan (waktu, hari, kebutuhan khusus), baru cocokkan satu per satu ke baris tabel yang relevan.",
+      "Soal info retrieval biasanya punya 2-3 syarat sekaligus (misal: 'hari kerja' + 'setelah jam 19' + 'tanpa reservasi') — jawaban yang benar harus memenuhi SEMUA syarat itu, bukan hanya salah satu.",
+      "Perhatikan kata kunci seperti '※' atau catatan kaki di tabel — itu sering jadi pengecualian penting yang mengubah jawaban (misal fasilitas tertentu butuh syarat khusus yang tidak berlaku untuk fasilitas lain)."
+    ]
+  }
+}

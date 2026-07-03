@@ -1,0 +1,41 @@
+{
+  "lang-mondai-1-q1": "西 dibaca SEI dalam kata kanji gabungan formal seperti 西洋 (せいよう, \"Barat\"). Bunyi にし hanya dipakai saat 西 berdiri sendiri sebagai arah mata angin.",
+  "lang-mondai-1-q2": "複雑 dibaca ふくざつ, berarti \"rumit/kompleks\" — pas untuk \"penjelasan yang rumit\". Pilihan lain (ふっさつ/ふくさつ/ふっざつ) bukan bacaan yang benar untuk kanji ini.",
+  "lang-mondai-1-q3": "知らない dibaca しらない, berarti \"tidak tahu/tidak kenal\" — dari kata kerja 知る. ちらない/しれない/ちれない bukan bentuk konjugasi yang benar.",
+  "lang-mondai-1-q4": "頭痛 dibaca ずつう, berarti \"sakit kepala\" (頭=kepala, 痛=sakit). とうつう/とうづう/づつう bukan bacaan yang benar — jangan membaca 頭 sebagai とう di kata ini.",
+  "lang-mondai-1-q5": "終点 dibaca しゅうてん, berarti \"stasiun/halte terakhir\". Hati-hati dengan しゅうでん yang artinya \"kereta terakhir\" (終電) — beda kanji, beda arti, gampang salah dengar/baca.",
+  "lang-mondai-1-q6": "悔しい dibaca くやしい, berarti \"kesal/menyesal karena kalah\" — pas untuk ekspresi wajah setelah kalah bertanding. くるしい(苦しい)=berat/menyiksa, さびしい(寂しい)=sepi, きびしい(厳しい)=keras/ketat.",
+  "lang-mondai-1-q7": "美しい dibaca うつくしい, berarti \"cantik/indah\" — pas untuk menggambarkan kimono. やさしい=baik hati/mudah, めずらしい=jarang ada, すばらしい=luar biasa — semua beda makna.",
+  "lang-mondai-1-q8": "郵便 dibaca ゆうびん, berarti \"pos/surat-menyurat\". ようびん dan ゆうべん bukan bacaan yang benar — perhatikan urutan vokal う dan beda い/え.",
+
+  "lang-mondai-2-q9": "まわり ditulis 周り, berarti \"sekitar/sekeliling\". 回り juga dibaca まわり tapi lebih ke arti \"putaran/keliling\" (bukan area sekitar), sedangkan 返り dan 巡り tidak cocok secara makna di kalimat ini.",
+  "lang-mondai-2-q10": "ず dalam konteks \"melihat diagram penjelasan untuk merakit\" ditulis 図 (diagram/gambar teknis), bukan 絵 (え, lukisan/gambar artistik) atau 表 (ひょう, tabel data).",
+  "lang-mondai-2-q11": "へりました (berkurang) ditulis 減りました dari kata kerja 減る. 細る=mengecil/kurus, 低る bukan kata baku, 消りました bukan bentuk yang benar dari 消える/消す.",
+  "lang-mondai-2-q12": "ほどう (trotoar) ditulis 歩道 (歩=jalan kaki + 道=jalan). 走道 secara harfiah \"jalan lari\" bukan kata yang lazim dipakai untuk arti ini.",
+  "lang-mondai-2-q13": "きこえた (terdengar) ditulis 聞こえた dari kata kerja 聞こえる. 聴える/聴こえる/聞えた bukan bentuk penulisan kanji yang benar untuk kata ini.",
+  "lang-mondai-2-q14": "せいかく (kepribadian) ditulis 性格. Hati-hati dengan 姓格/性各/姓各 yang menukar urutan atau kanji mirip — 性 (sifat) jangan tertukar dengan 姓 (nama keluarga).",
+
+  "lang-mondai-3-q15": "時差 (じさ) berarti \"selisih waktu\" antarwilayah/negara — pas untuk konteks selisih 8 jam Tokyo-London. 時代=zaman, 時期=periode, 時速=kecepatan per jam.",
+  "lang-mondai-3-q16": "しかたない berarti \"tidak ada pilihan lain/terpaksa\" — cocok untuk situasi pertandingan dibatalkan jadi terpaksa nonton TV di rumah. くわしい=detail, だらしない=tidak rapi, うらやましい=iri.",
+  "lang-mondai-3-q17": "決心 (けっしん) berarti \"tekad/keputusan bulat\" — pas untuk \"bertekad kuliah ke luar negeri\". 予想=prediksi, 証明=pembuktian, 仮定=andaian.",
+  "lang-mondai-3-q18": "冗談 (じょうだん) berarti \"lelucon\" — cocok untuk kakak yang suka melucu dan membuat keluarga tertawa. 感想=kesan, 文句=keluhan, 自慢=kesombongan.",
+  "lang-mondai-3-q19": "預けて dari 預ける berarti \"menitipkan\" — pas untuk menitipkan koper di resepsionis hotel sebelum kamar siap. 泊めて=menginapkan orang, 配って=membagikan, 与えて=memberi.",
+  "lang-mondai-3-q20": "アナウンス berarti \"pengumuman\" (lewat speaker) — pas untuk pengumuman keterlambatan pesawat di stasiun/bandara. ガイダンス=bimbingan, コマーシャル=iklan, スピーチ=pidato.",
+  "lang-mondai-3-q21": "案外 (あんがい) berarti \"di luar perkiraan\" — pas untuk \"dikira macet di hari libur, ternyata sepi\". 突然=tiba-tiba, 当然=wajar, 年中=sepanjang tahun.",
+  "lang-mondai-3-q22": "努力 (どりょく, kerja keras) paling pas untuk \"berjuang keras lalu sukses jadi politisi\" — 一生懸命努力して (berjuang sekuat tenaga). 納得=memahami/setuju, 期待=berharap, 注意=hati-hati — ketiganya tidak menggambarkan proses perjuangan.",
+  "lang-mondai-3-q23": "ぺこぺこ berarti \"sangat lapar\" — pas untuk \"perut keroncongan karena belum makan sejak pagi\". ぺらぺら=lancar bicara bahasa asing, からから=sangat kering (cocok untuk tenggorokan/cuaca, bukan rasa lapar), どきどき=jantung berdebar.",
+  "lang-mondai-3-q24": "確実な (かくじつな) berarti \"pasti/dapat dipercaya\" — pas untuk info yang didengar langsung dari sumbernya. 満足な=memuaskan, 正常な=normal, 完全な=sempurna.",
+  "lang-mondai-3-q25": "取り付けて dari 取り付ける berarti \"memasang (alat/perangkat)\" — pas untuk memasang AC di dinding. 取り上げて=mengambil/mencabut, 受け入れて=menerima, 引き受けて=menyanggupi tugas.",
+
+  "lang-mondai-4-q26": "柔らかい (やわらかい) berarti \"lembut\". Pilihan やわらかい menuliskannya dalam hiragana dengan arti dan bacaan yang identik. かたい=keras, ぬれた=basah, きれいな=bersih/cantik — bukan sinonim dari \"lembut\".",
+  "lang-mondai-4-q27": "さっき berarti \"baru saja/sebentar tadi\" — parafrasenya adalah 少し前に (\"sedikit sebelumnya\"). 急いで=dengan bergegas, ゆっくり=pelan-pelan — keduanya tidak menunjukkan keterangan waktu.",
+  "lang-mondai-4-q28": "オフィス (dari bahasa Inggris \"office\") sama artinya dengan 事務所 (じむしょ, kantor). 居間=ruang keluarga, 廊下=koridor, 風呂=kamar mandi.",
+  "lang-mondai-4-q29": "指導 (しどう) berarti \"membimbing/mengajar\" — parafrasenya adalah 教えて (mengajari). 調べて=meneliti, 答えて=menjawab, 聞いて=mendengar/bertanya.",
+  "lang-mondai-4-q30": "おしまいにしましょう berarti \"sudahi/akhiri\" — sama dengan 終わりにしましょう. 休みましょう=istirahat, 食事にしましょう=makan, 始めましょう=memulai (kebalikan dari makna asli).",
+
+  "lang-mondai-5-q31": "つかむ (memegang/menggenggam dengan erat) paling tepat untuk \"segera berpegangan pada pegangan tangan saat kereta berhenti mendadak\" — gerakan refleks menggenggam sesuatu untuk menjaga keseimbangan. Pilihan lain memakai kata kerja yang lebih cocok seperti 運ぶ (membawa) atau 受け止める (menangkap/menerima).",
+  "lang-mondai-5-q32": "修理 (memperbaiki barang/mesin) paling tepat untuk \"ban sepeda bocor diperbaiki di toko\". Untuk hubungan, tubuh, atau tulisan, kata yang lazim dipakai bukan 修理 melainkan 仲直り (berbaikan), 治療 (mengobati), atau 直す (membenarkan tulisan).",
+  "lang-mondai-5-q33": "目的 (tujuan) paling tepat untuk \"tujuan riset ini adalah meneliti efek obat baru\". Untuk target angka penjualan, preferensi tempat duduk, atau alasan perjalanan dinas, kata yang lazim dipakai adalah 目標, 希望, atau 理由.",
+  "lang-mondai-5-q34": "懐かしい (rasa nostalgia/kangen) paling tepat untuk \"melihat foto masa kecil jadi merasa nostalgia\". Untuk bangunan tua, hubungan pernikahan lama, atau pertemanan baru, kata 懐かしい dipakai secara tidak alami pada pilihan-pilihan lain.",
+  "lang-mondai-5-q35": "変化 (perubahan) paling tepat untuk \"kehidupan orang berubah besar sejak internet muncul\" — perubahan besar dan menyeluruh dalam masyarakat. Untuk janji yang batal, alamat pindah, atau pergantian tugas MC, kata yang lazim dipakai adalah キャンセル, 変更, atau 交代."
+}

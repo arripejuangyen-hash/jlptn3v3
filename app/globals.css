@@ -1,0 +1,203 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;700;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap");
+@import "tailwindcss";
+
+:root {
+  --paper: #faf9f5;
+  --paper-dim: #f0eee6;
+  --ink: #1c1c1a;
+  --ink-soft: #4a473f;
+  --ink-faint: #8a8678;
+  --seal-red: #b53d30;
+  --pass-green: #45573f;
+  --rule: #d8d4c6;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-dim: var(--paper-dim);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-faint: var(--ink-faint);
+  --color-seal: var(--seal-red);
+  --color-pass: var(--pass-green);
+  --color-rule: var(--rule);
+  --font-display: "Noto Serif JP", serif;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* ---- Print / Export PDF ---- */
+/* Default: elemen .print-only disembunyikan di layar normal */
+.print-only {
+  display: none;
+}
+
+@media print {
+  /* Sembunyikan seluruh UI interaktif biasa saat print */
+  .screen-only {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block;
+  }
+
+  @page {
+    size: A4;
+    margin: 16mm 14mm;
+  }
+
+  body {
+    background: #fff;
+    color: #1c1c1a;
+  }
+
+  .print-page {
+    font-family: "Inter", sans-serif;
+    color: #1c1c1a;
+  }
+
+  .print-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 2px solid #1c1c1a;
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+  }
+
+  .print-eyebrow {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #b53d30;
+    margin: 0 0 4px;
+  }
+
+  .print-title {
+    font-family: "Noto Serif JP", serif;
+    font-weight: 700;
+    font-size: 20px;
+    margin: 0;
+  }
+
+  .print-level-badge {
+    border: 2px solid #1c1c1a;
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 4px 10px;
+  }
+
+  .print-meta-table {
+    width: 100%;
+    font-size: 11px;
+    margin-bottom: 16px;
+    border-collapse: collapse;
+  }
+  .print-meta-table td {
+    padding: 4px 8px 4px 0;
+    border-bottom: 1px solid #d8d4c6;
+  }
+  .print-meta-label {
+    color: #8a8678;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    width: 22%;
+  }
+
+  .print-score-box {
+    border: 1.5px solid #1c1c1a;
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+  }
+  .print-score-number {
+    font-family: "Noto Serif JP", serif;
+    font-weight: 900;
+    font-size: 42px;
+    line-height: 1;
+  }
+  .print-score-detail {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11px;
+    color: #4a473f;
+  }
+
+  .print-section-title {
+    font-family: "Noto Serif JP", serif;
+    font-weight: 700;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-bottom: 1px solid #1c1c1a;
+    padding-bottom: 5px;
+    margin: 18px 0 8px;
+  }
+
+  .print-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+    margin-bottom: 4px;
+  }
+  .print-table th {
+    text-align: left;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 9px;
+    text-transform: uppercase;
+    color: #8a8678;
+    border-bottom: 1px solid #1c1c1a;
+    padding: 4px 6px;
+  }
+  .print-table td {
+    padding: 5px 6px;
+    border-bottom: 1px solid #d8d4c6;
+    vertical-align: top;
+  }
+  .print-table-num {
+    text-align: right;
+    font-family: "JetBrains Mono", monospace;
+    white-space: nowrap;
+  }
+  .print-table-wrong tr {
+    break-inside: avoid;
+  }
+  .print-question-text {
+    max-width: 320px;
+  }
+
+  .print-perfect {
+    font-family: "Noto Serif JP", serif;
+    font-weight: 700;
+    margin-top: 18px;
+  }
+
+  .print-footer {
+    margin-top: 28px;
+    padding-top: 10px;
+    border-top: 1px solid #d8d4c6;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 9px;
+    color: #8a8678;
+  }
+}
