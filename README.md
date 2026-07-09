@@ -36,3 +36,4 @@ Atau hubungkan repo ini ke https://vercel.com/new — Vercel otomatis mendeteksi
 ## Catatan hak cipta
 
 Semua soal di `data/` adalah soal latihan **original**, ditulis untuk meniru gaya dan tingkat kesulitan JLPT resmi — bukan reproduksi dari soal ujian asli milik Japan Foundation/JEES.
+"# jlptn3v3" 
